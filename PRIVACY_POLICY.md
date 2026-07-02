@@ -1,4 +1,4 @@
-Privacy Policy for Neon Drift
+Privacy Policy for Neon Overdrive
 Last updated: June 2026
 Neon Drift ("we", "us", or "our") respects your privacy. This Privacy Policy explains how we handle information when you play our game.
 
